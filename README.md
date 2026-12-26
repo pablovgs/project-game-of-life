@@ -186,7 +186,7 @@ Lance tous les tests automatiques :
 
 ## 👨‍💻 Auteur
 
-Projet réalisé par Théo PRIEUR et Pablo VILLEGAS-ALVAREZ
+Projet réalisé par Théo PRIEUR et Pablo
 
 
 ---
